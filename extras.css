@@ -81,7 +81,6 @@
   .affiliation .statbiomed { --logo-width: 11rem }
   .affiliation .hkumed { --logo-width: 5rem }
   .affiliation span + span { font-size: .875rem }
-  .experience-mark { grid-row: 1/3; width: 3rem; height: 3rem; font-size: .84rem }
   .award-list>div { grid-template-columns: 1fr; gap: .4rem }
 }
 @media (max-width: 405px) {

@@ -294,6 +294,14 @@ footer p:last-child { justify-self: end; margin: 0 }
 .emblem.vanderbilt { --crop-w: 245; --logo-width: 3.05rem }
 .emblem.statbiomed { --crop-w: 91; --logo-width: 1.7rem }
 .emblem.coi { --crop-w: 246; --logo-width: 2.7rem }
+.emblem.gf-xinde {
+  --source-w: 408; --crop-x: 51; --crop-y: 16; --crop-w: 313; --crop-h: 292;
+  --logo-width: 2.85rem;
+}
+.emblem.ubc {
+  --source-w: 430; --crop-x: 65; --crop-y: 17; --crop-w: 270; --crop-h: 366;
+  --logo-width: 2.1rem;
+}
 .emblem.hkumed { --crop-w: 233; --logo-width: 2.45rem }
 .project-link { display: block; width: fit-content; margin-top: .6rem; font-size: 1rem }
 .open-badge, .archive-image span {
@@ -355,17 +363,6 @@ blockquote { margin-top: 1rem; font: 480 1.65rem/1.38 var(--display) }
 /* CV */
 .timeline { list-style: none; padding: 0 }
 .timeline li { padding: 2rem 0; display: grid; grid-template-columns: 11rem 4rem 1fr; gap: 1.4rem }
-.experience-mark {
-  display: grid;
-  place-items: center;
-  width: 3.5rem;
-  height: 3.5rem;
-  background: var(--wash);
-  border-radius: 50%;
-  font-size: .93rem;
-  color: var(--blue);
-  font-weight: 700;
-}
 .timeline time, .award-list span { color: var(--muted); font-size: 1rem; font-weight: 500 }
 .timeline h3, .award-list h3, .cv-block h3 { font-size: 1.35rem }
 .timeline p { color: var(--blue); margin: .3rem 0 .6rem; font-weight: 550 }
